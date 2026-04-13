@@ -28,4 +28,4 @@ func _on_reset_requested():
 	level_reset_requested.emit()
 
 func _check_goals_status(goal: Platform):
-	return goal.occupied == true
+a	return goal.occupied == true

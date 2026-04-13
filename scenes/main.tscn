@@ -18,11 +18,11 @@
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_jyhfs"]
 shader = ExtResource("1_0wfyh")
-shader_parameter/scroll_speed = 0.030000001425
+shader_parameter/scroll_speed = 0.03
 shader_parameter/angle_degrees = 45.0
 shader_parameter/repeat_x = 10.0
 shader_parameter/repeat_y = 10.0
-shader_parameter/tint = Color(1, 1, 1, 0.19607843)
+shader_parameter/tint = Color(1, 1, 1, 0.196078)
 
 [sub_resource type="AnimatedTexture" id="AnimatedTexture_yc10j"]
 frames = 5
@@ -58,7 +58,7 @@ offset_right = 160.0
 offset_bottom = 90.0
 grow_horizontal = 2
 grow_vertical = 2
-color = Color(0.4509804, 0.84313726, 0.9019608, 1)
+color = Color(0.45098, 0.843137, 0.901961, 1)
 
 [node name="TextureRect" type="TextureRect" parent="Background"]
 material = SubResource("ShaderMaterial_jyhfs")
@@ -76,7 +76,7 @@ stretch_mode = 6
 
 [node name="Gameplay" type="Node2D" parent="."]
 
-[node name="Level1" parent="Gameplay" instance=ExtResource("4_jkv2x")]
+[node name="Level" parent="Gameplay" instance=ExtResource("4_jkv2x")]
 
 [node name="UI" type="CanvasLayer" parent="."]
 
